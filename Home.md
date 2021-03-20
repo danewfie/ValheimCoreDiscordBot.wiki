@@ -15,6 +15,10 @@ This is a project I put together to allow my friends to be able to control a Val
 ### Logging
 All server events are logged so you can troubleshoot later
 
+### Memory Utilization
+This will vary per server, but utilization of the bot itself (not valheim server) is very low.
+
+![memory_utilization](https://user-images.githubusercontent.com/10082062/111884474-42949480-8998-11eb-8e95-183560158880.png)
 
 ***
 
